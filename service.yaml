@@ -10,3 +10,4 @@ spec:
       nodePort: 30303
   selector:
     component: web
+    
